@@ -1,25 +1,26 @@
+<h1 align="center">Hi 👋, I'm Husni Mubarak</h1>
+<h3 align="center">Content Creator, Video Editor & Full-Stack Developer (Django + React) from Kerala</h3>
 
-
-
-
-<h1 align="center">Hi 👋, I'm Husni mubarak v</h1>
-<h3 align="center">Full-Stack Developer Specializing in Django & React.js</h3>
-
+<p align="center">
+  🌐 <a href="https://husnimubarak.com"><b>husnimubarak.com</b></a>
+</p>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mubarak-v&label=Profile%20views&color=0e75b6&style=flat" alt="mubarak-v" /> </p>
 
-- 🌱 I’m currently learning **🌱 I’m currently learning best practices for scalable, full-stack applications with Django and React.**
-
-- 👨‍💻 All of my projects are available at [👨‍💻 All of my projects are available at GitHub(https://github.com/mubarak-v).](👨‍💻 All of my projects are available at GitHub(https://github.com/mubarak-v).)
-
-- 💬 Ask me about **💬 Ask me about Django best practices, React components, or full-stack development with Python.**
-
-- 📫 How to reach me **📫 How to reach me: Connect with me on [LinkedIn](https://www.linkedin.com/in/husni-mubarak-v-7a81aa313?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) or email me at (mailto:husnimubarakvattoli1@gmail.com).**
+- 🎬 I create content and edit videos (Reels, ads, YouTube) for businesses in Malappuram, Kerala: [husnimubarak.com](https://husnimubarak.com)
+- 💻 I build web apps with **Python, Django and React**
+- 🤖 I use AI tools for video and scripts: Claude, Google Flow, Higgsfield, ElevenLabs
+- 🌱 Currently learning best practices for scalable full-stack applications
+- 👨‍💻 All my projects are on [GitHub](https://github.com/mubarak-v?tab=repositories)
+- 💬 Ask me about Django, React, video editing or content creation
+- 📫 Reach me: [husnimubarakvattoli1@gmail.com](mailto:husnimubarakvattoli1@gmail.com) · [LinkedIn](https://www.linkedin.com/in/husni-mubarak-v)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://twitter.com/husni_mubarak_v" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="husni_mubarak_v" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/husni mubarak v" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="husni mubarak v" height="30" width="40" /></a>
+<a href="https://husnimubarak.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/globe.svg" alt="Website" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/husni-mubarak-v" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
+<a href="https://www.instagram.com/_.husni.mubarak" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
+<a href="https://x.com/husni_mubarak_v" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="X" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
